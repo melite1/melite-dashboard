@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/melite-dashboard/static/css/main.299b3c4a.css",
+    "main.js": "/melite-dashboard/static/js/main.c39246b3.js",
+    "index.html": "/melite-dashboard/index.html",
+    "main.299b3c4a.css.map": "/melite-dashboard/static/css/main.299b3c4a.css.map",
+    "main.c39246b3.js.map": "/melite-dashboard/static/js/main.c39246b3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.299b3c4a.css",
+    "static/js/main.c39246b3.js"
+  ]
+}
