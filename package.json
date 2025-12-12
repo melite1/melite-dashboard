@@ -1,5 +1,6 @@
 {
   "name": "melite-dashboard",
+  "homepage": "https://melite1.github.io/melite-dashboard",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -17,7 +18,10 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+
   },
   "eslintConfig": {
     "extends": [
@@ -39,6 +43,7 @@
   },
   "devDependencies": {
     "ajv": "^6.12.6",
-    "ajv-keywords": "^3.5.2"
+    "ajv-keywords": "^3.5.2",
+    "gh-pages": "^6.3.0"
   }
 }
